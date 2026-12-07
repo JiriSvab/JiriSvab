@@ -27,9 +27,8 @@ I care about **vibe coding, content quality and automation**, and more and more 
 
 ### 📌 Currently exploring
 
-- LLM-assisted translation review with full page context
 - Automated QC and validation for CMS publishing (ISO 9001-friendly workflows)
-- Generative Engine Optimization (GEO): making content visible to AI search
+- - **Domain Scrapper**: Python tool that audits a domain portfolio (DNS, mail, website, bound services, expiry dates) and recommends which domains to renew and which to let expire
 
 ---
 
