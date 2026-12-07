@@ -28,7 +28,7 @@ I care about **vibe coding, content quality and automation**, and more and more 
 ### 📌 Currently exploring
 
 - Automated QC and validation for CMS publishing (ISO 9001-friendly workflows)
-- - **Domain Scrapper**: Python tool that audits a domain portfolio (DNS, mail, website, bound services, expiry dates) and recommends which domains to renew and which to let expire
+- **Domain Scrapper**: Python tool that audits a domain portfolio (DNS, mail, website, bound services, expiry dates) and recommends which domains to renew and which to let expire
 
 ---
 
