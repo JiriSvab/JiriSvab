@@ -1,6 +1,6 @@
 # Hi, I'm Jiri
 
-**Digital Operations Team Lead** in Barcelona. I run a large multilingual web estate (~20,000 URLs in 18 languages on Sitecore, plus 14 WordPress sites), and I write code whenever a manual process is slowing my team down.
+**Digital Operations Team Lead** in Barcelona. I run a large multilingual web estate (~50,000 URLs in 32 languages on Sitecore, plus 14 WordPress sites), and I write code whenever a manual process is slowing my team down.
 
 I care about **vibe coding, content quality and automation**, and more and more about using **LLMs** to make content operations faster and more reliable.
 
